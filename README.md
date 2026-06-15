@@ -17,12 +17,10 @@ Aplikasi GUI berbasis web sederhana menggunakan **Streamlit** dan **Pandas** unt
    cd project_manajemen_mhs```
 
 2. Pastikan Anda telah menginstal dependensi:
-```bash
-pip install streamlit pandas```
+```bash pip install streamlit pandas```
 
 4. Jalankan aplikasi:
-```bash
-streamlit run app.py ```
+```bash streamlit run app.py ```
 
 🔒 Akun Demo
 Username: dilah

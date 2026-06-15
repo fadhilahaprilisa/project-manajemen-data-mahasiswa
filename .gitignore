@@ -1,0 +1,9 @@
+# Mengabaikan cache python
+__pycache__/
+*.pyc
+
+# Mengabaikan file data lokal agar tidak menimpa data orang lain
+data_mahasiswa.csv
+
+# Mengabaikan folder konfigurasi lokal Streamlit
+.streamlit/
